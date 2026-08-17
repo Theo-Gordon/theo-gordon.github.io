@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- The cached board is disposable; settings are worth restoring. -->
+    <exclude domain="file" path="datastore/cached_board.preferences_pb" />
+</full-backup-content>
